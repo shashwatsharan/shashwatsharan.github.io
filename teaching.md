@@ -1,9 +1,6 @@
 ---
 layout: default
 title: Teaching
-# Paste the Google Drive link for each course's lecture notes between the quotes.
-# Leave it empty ("") and the "Lecture notes" link stays hidden.
-notes_appm1360: ""
 ---
 
 ## Instructor of record
@@ -11,7 +8,7 @@ notes_appm1360: ""
 #### University of Colorado Boulder
 
 Fall 2026
-: APPM 1360: Calculus 2 {% if page.notes_appm1360 != "" %} · [Lecture notes]({{ page.notes_appm1360 }}){: .notes}{% endif %}
+: APPM 1360: Calculus 2 · [Lecture notes](/teaching/appm1360/){: .notes} · [Teaching visualisations](/teaching/visualisations/){: .notes}
 
 #### University of California, Merced
 
