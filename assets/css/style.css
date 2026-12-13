@@ -303,3 +303,16 @@ details.result[open] > summary::before { transform: none; content: "\25BE\2002" 
 .vis-text h3 { margin-top: 0; }
 .vis video, .vis img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
 @media (max-width: 700px) { .vis { grid-template-columns: 1fr; gap: 0.8rem; } }
+
+/* ---------- click-to-play videos ----------
+   Videos with preload="none" show their poster and a big play button,
+   and only start downloading when the button is clicked. */
+.play-wrap { position: relative; }
+.play-btn {
+  position: absolute; inset: 0; margin: auto; width: 4.4rem; height: 4.4rem;
+  border: 0; border-radius: 50%; padding: 0; cursor: pointer;
+  background: rgba(0, 0, 0, 0.55); display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s, transform 0.15s;
+}
+.play-btn:hover, .play-btn:focus-visible { background: rgba(0, 0, 0, 0.78); transform: scale(1.06); }
+.play-btn svg { width: 2rem; height: 2rem; fill: #ffffff; margin-left: 0.25rem; }
