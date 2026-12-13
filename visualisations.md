@@ -8,7 +8,7 @@ Animations I use in class to build intuition for the ideas in my courses.
 
 [← Back to Teaching](/teaching/)
 
-## APPM 1360: Calculus 2
+## Calculus 2
 
 {% assign troch = site.static_files | where: "path", "/assets/visualisations/appm1360/cycloid/trochoids.mp4" | first %}
 {% if troch %}{% assign vidsrc = "/assets/visualisations/appm1360/cycloid/trochoids.mp4" %}{% else %}{% assign vidsrc = "/assets/visualisations/appm1360/cycloid/cycloid.mp4" %}{% endif %}
