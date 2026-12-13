@@ -5,11 +5,9 @@ title: Home
 
 ## About
 
-I'm the **Keith Julien Visiting Assistant Professor** in the [Department of Applied Mathematics](https://www.colorado.edu/amath/) at the University of Colorado Boulder. I obtained my Ph.D. in Applied Mathematics from the University of California, Merced in 2026, advised by Boaz Ilan. Before that, I received my M.S. in Applied Mathematics from San Diego State University, advised by Antonio Palacios.
+Welcome to my site! I'm the Keith Julien Visiting Assistant Professor in the [Department of Applied Mathematics](https://www.colorado.edu/amath/) at CU Boulder. I got my PhD from UC Merced in 2026, working with Boaz Ilan, and before that my MS in Applied Mathematics from San Diego State University.
 
-I work on the nonlinear dynamics of waves in physical systems, and my interests mostly lie in the intersection of dispersive hydrodynamics, ultracold atomic physics and fluid dynamics. The goal of my research is to understand how nonlinearity, dispersion and confinement shape the evolution of waves in systems such as Bose–Einstein condensates and shallow water flows. I combine asymptotic and perturbation analysis with large scale numerical computation, and I work closely with experimental collaborators to test theory directly against experiment. If you're interested in learning more, my [research](/research/) page describes some of my current projects.
-
-Here is my [CV](/cv/), which has a more complete list of activities.
+Here you'll find... stuff! Mostly things I like and find interesting. My mathematical research lives [here](/research/), and I also post the [visualisations](/teaching/visualisations/) I use in my courses to help ideas click.
 
 ## News
 
