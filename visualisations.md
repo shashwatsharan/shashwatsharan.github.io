@@ -20,7 +20,7 @@ Animations I use in class to build intuition for the ideas in my courses.
 A thin shell at radius $$x$$, flattened out, is a slab of length $$2\pi x$$, height $$f(x)$$ and thickness $$dx$$. Adding up all the shells gives the volume $$V = \int_a^b 2\pi x\, f(x)\,dx$$.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/shells.mp4"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/shells-poster.jpg" src="/assets/visualisations/calculus2/shells.mp4"></video>
 </div>
 {% endif %}
 
@@ -34,7 +34,7 @@ A thin shell at radius $$x$$, flattened out, is a slab of length $$2\pi x$$, hei
 Revolving $$y = 1/x$$ for $$x \ge 1$$ about the $$x$$ axis gives a horn with finite volume, $$\pi \int_1^\infty \frac{dx}{x^2} = \pi$$, but infinite surface area, since $$2\pi \int_1^\infty \frac{1}{x}\sqrt{1 + \frac{1}{x^4}}\,dx \ge 2\pi \int_1^\infty \frac{dx}{x} = \infty$$. It can be filled with paint, yet its inside surface could never be painted.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/gabriels-horn.mp4"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/gabriels-horn-poster.jpg" src="/assets/visualisations/calculus2/gabriels-horn.mp4"></video>
 </div>
 {% endif %}
 
@@ -59,7 +59,7 @@ On the left, repeatedly halving what is left of a unit square shows $$\tfrac12 +
 The terms $$1/n$$ shrink to zero, yet their sum is infinite. Grouping the terms in blocks of $$1, 1, 2, 4, 8, \dots$$ shows that every block adds at least $$\tfrac12$$, so the partial sums grow without bound, though very slowly.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/appm1360/harmonic-series/harmonic-series.mp4"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/harmonic-series-poster.jpg" src="/assets/visualisations/appm1360/harmonic-series/harmonic-series.mp4"></video>
 </div>
 {% endif %}
 
@@ -73,7 +73,7 @@ The terms $$1/n$$ shrink to zero, yet their sum is infinite. Grouping the terms 
 Taylor polynomials of $$\sin x$$ (top) follow the curve over a wider and wider interval as terms are added. Those of $$\frac{1}{1+x^2} = 1 - x^2 + x^4 - \cdots$$ (bottom) only ever agree with it for $$\lvert x \rvert < 1$$, even though the function is smooth everywhere. The reason lies in the complex plane, where $$1 + x^2$$ vanishes at $$x = \pm i$$, a distance $$1$$ from the origin.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/taylor.mp4"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/taylor-poster.jpg" src="/assets/visualisations/calculus2/taylor.mp4"></video>
 </div>
 {% endif %}
 
@@ -87,7 +87,7 @@ Taylor polynomials of $$\sin x$$ (top) follow the curve over a wider and wider i
 A point fixed to a wheel of radius $$r$$ rolling along a line traces a trochoid, $$x(t) = rt - d\sin t$$ and $$y(t) = r - d\cos t$$, where $$d$$ is the distance of the point from the centre of the wheel. A point inside the rim, $$d < r$$, traces a smooth wave (top). A point on the rim, $$d = r$$, traces the cycloid with its sharp cusps (middle). A point outside the rim, $$d > r$$, traces a curve with loops (bottom).
 
 </div>
-<video controls muted playsinline preload="metadata" src="{{ vidsrc }}"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/trochoids-poster.jpg" src="{{ vidsrc }}"></video>
 </div>
 
 {% assign v = site.static_files | where: "path", "/assets/visualisations/calculus2/epicycloids.mp4" | first %}
@@ -100,6 +100,6 @@ A point fixed to a wheel of radius $$r$$ rolling along a line traces a trochoid,
 A circle of radius $$r$$ rolling around the outside of a fixed circle of radius $$R$$ traces an epicycloid, the cardioid when $$R = r$$ and the nephroid when $$R = 2r$$ (top). Rolling around the inside traces a hypocycloid, the deltoid when $$R = 3r$$ and the astroid when $$R = 4r$$ (bottom). The curve closes up after one trip around exactly when $$R/r$$ is a whole number, and then has $$R/r$$ cusps.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/epicycloids.mp4"></video>
+<video controls muted playsinline preload="none" poster="/assets/visualisations/calculus2/epicycloids-poster.jpg" src="/assets/visualisations/calculus2/epicycloids.mp4"></video>
 </div>
 {% endif %}
