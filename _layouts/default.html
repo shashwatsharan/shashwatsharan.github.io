@@ -36,6 +36,8 @@
     });"></script>
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {%- comment -%} Theme: set site_theme in _config.yml. 'paper' (the original look) needs no extra file. {%- endcomment -%}
+  {% if site.site_theme and site.site_theme != 'paper' %}<link rel="stylesheet" href="{{ '/assets/css/themes/' | append: site.site_theme | append: '.css' | relative_url }}">{% endif %}
 </head>
 <body>
   <header class="site-header">
