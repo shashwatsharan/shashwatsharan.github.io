@@ -296,3 +296,10 @@ details.result[open] > summary::before { transform: none; content: "\25BE\2002" 
   .lightbox { padding: 1rem 0.5rem; }
   .lb-prev, .lb-next { font-size: 2.3rem; top: auto; bottom: 0.6rem; transform: none; }
 }
+
+/* ---------- teaching visualisations: text on the left, video on the right ---------- */
+.vis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.75rem; align-items: center; margin: 1.5rem 0 2.5rem; }
+.vis > :only-child { grid-column: 1 / -1; }
+.vis-text h3 { margin-top: 0; }
+.vis video, .vis img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
+@media (max-width: 700px) { .vis { grid-template-columns: 1fr; gap: 0.8rem; } }
