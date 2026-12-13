@@ -18,7 +18,7 @@ A point on the rim of a rolling wheel traces a cycloid. It is the standard first
 {% if vid %}
 <figure>
   <video controls muted playsinline preload="metadata" src="/assets/visualisations/appm1360/cycloid/cycloid.mp4"></video>
-  <figcaption>A circle of radius $$r$$ rolling along a line, with a point on its rim tracing the cycloid.</figcaption>
+  <figcaption>A circle of radius \(r\) rolling along a line, with a point on its rim tracing the cycloid.</figcaption>
 </figure>
 {% endif %}
 
@@ -33,7 +33,7 @@ The terms $$1/n$$ shrink to zero, yet their sum is infinite. Grouping the terms 
 {% if vid %}
 <figure>
   <video controls muted playsinline preload="metadata" src="/assets/visualisations/appm1360/harmonic-series/harmonic-series.mp4"></video>
-  <figcaption>Oresme's grouping argument for $$\sum 1/n = \infty$$.</figcaption>
+  <figcaption>Oresme's grouping argument for \(\sum 1/n = \infty\).</figcaption>
 </figure>
 {% endif %}
 
