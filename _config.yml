@@ -22,10 +22,13 @@ links:
     icon: profile
 
 # Look of the whole site. Change this one word to switch, then commit.
-#   paper  the original look (serif, small capitals, cream background)
-#   retro  plain Helvetica on grey with white panels, like Paul's Online Notes
+#   paper     the original look (serif, small capitals, cream background)
+#   retro     Helvetica with typewriter headings, red accents, cream page
+#   web1      1990s academic home page (Times, blue and purple links, grey rules)
+#   terminal  green-screen computer (monospace on black)
+#   win95     Windows 95 desktop (teal page, grey bevelled windows)
 # Each theme other than paper lives in assets/css/themes/<name>.css
-site_theme: retro
+site_theme: win95
 
 # Navigation bar (order matters)
 nav:
