@@ -17,7 +17,7 @@ Animations I use in class to build intuition for the ideas in my courses.
 
 ### Volumes by cylindrical shells
 
-A thin strip at distance $$x$$ from the axis sweeps out a cylindrical shell when the region is revolved, and as the strip slides along the $$x$$ axis its shell grows and shrinks with it. Letting the width $$dx$$ of the strip shrink towards zero and sweeping it from the axis to the edge of the region builds up the whole solid, shell by shell. Each shell, flattened out, is a thin slab of length $$2\pi x$$, height $$f(x)$$ and thickness $$dx$$, so the volume is $$V = \int_a^b 2\pi x\, f(x)\,dx$$.
+A thin shell at radius $$x$$, flattened out, is a slab of length $$2\pi x$$, height $$f(x)$$ and thickness $$dx$$. Adding up all the shells gives the volume $$V = \int_a^b 2\pi x\, f(x)\,dx$$.
 
 </div>
 <video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/shells.mp4"></video>
