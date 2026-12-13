@@ -7,7 +7,7 @@ title: Home
 
 Welcome to my site! I'm currently the Keith Julien Visiting Assistant Professor in the Department of Applied Mathematics at CU Boulder. I got my PhD from UC Merced in 2026, working with Boaz Ilan, and before that my MS in Applied Mathematics from San Diego State University.
 
-Here you'll find... stuff! Mostly things I like and find interesting. My mathematical research lives [here](/research/), and I also post the [visualisations](/teaching/visualisations/) I use in my courses to help ideas click.
+Here you'll find... stuff! Mostly things I like and find interesting. My mathematical research lives [here](/research/), and I also post some [visualisations](/teaching/visualisations/) I create for my courses to help ideas click.
 
 ## News
 
