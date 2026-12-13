@@ -77,8 +77,8 @@ Taylor polynomials of $$\sin x$$ (top) follow the curve over a wider and wider i
 </div>
 {% endif %}
 
-{% assign troch = site.static_files | where: "path", "/assets/visualisations/appm1360/cycloid/trochoids.mp4" | first %}
-{% if troch %}{% assign vidsrc = "/assets/visualisations/appm1360/cycloid/trochoids.mp4" %}{% else %}{% assign vidsrc = "/assets/visualisations/appm1360/cycloid/cycloid.mp4" %}{% endif %}
+{% assign troch = site.static_files | where: "path", "/assets/visualisations/calculus2/trochoids.mp4" | first %}
+{% if troch %}{% assign vidsrc = "/assets/visualisations/calculus2/trochoids.mp4" %}{% else %}{% assign vidsrc = "/assets/visualisations/appm1360/cycloid/trochoids.mp4" %}{% endif %}
 <div class="vis">
 <div class="vis-text" markdown="1">
 
