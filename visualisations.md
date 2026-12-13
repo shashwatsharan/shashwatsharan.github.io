@@ -17,7 +17,7 @@ Animations I use in class to build intuition for the ideas in my courses.
 
 ### Volumes by cylindrical shells
 
-A thin strip at distance $$x$$ from the axis sweeps out a cylindrical shell when the region is revolved. Shells at every radius fill the solid. Cutting one shell open and unrolling it gives a flat slab of length $$2\pi x$$, height $$f(x)$$ and thickness $$dx$$, so the volume is $$V = \int_a^b 2\pi x\, f(x)\,dx$$.
+A thin strip at distance $$x$$ from the axis sweeps out a cylindrical shell when the region is revolved. Sliding the strip across the region sweeps out a shell at every radius, and together the shells build up the whole solid. A single shell is a thin slab of length $$2\pi x$$, height $$f(x)$$ and thickness $$dx$$ once flattened, so the volume is $$V = \int_a^b 2\pi x\, f(x)\,dx$$.
 
 </div>
 <video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/shells.mp4"></video>
@@ -38,8 +38,6 @@ Revolving $$y = 1/x$$ for $$x \ge 1$$ about the $$x$$ axis gives a horn with fin
 </div>
 {% endif %}
 
-{% assign v = site.static_files | where: "path", "/assets/visualisations/calculus2/geometric-series.mp4" | first %}
-{% if v %}
 <div class="vis">
 <div class="vis-text" markdown="1">
 
@@ -48,9 +46,8 @@ Revolving $$y = 1/x$$ for $$x \ge 1$$ about the $$x$$ axis gives a horn with fin
 On the left, repeatedly halving what is left of a unit square shows $$\tfrac12 + \tfrac14 + \tfrac18 + \cdots = 1$$. On the right, each L shaped piece splits into three equal squares, one of them red, so the red squares make up a third of the whole and $$\tfrac14 + \tfrac1{16} + \tfrac1{64} + \cdots = \tfrac13$$.
 
 </div>
-<video controls muted playsinline preload="metadata" src="/assets/visualisations/calculus2/geometric-series.mp4"></video>
+<img src="/assets/visualisations/calculus2/geometric-series.svg" alt="A unit square repeatedly halved, with pieces labelled one half, one quarter, one eighth and so on, beside a unit square whose red squares of area one quarter, one sixteenth and one sixty-fourth make up a third of it">
 </div>
-{% endif %}
 
 {% assign vid = site.static_files | where: "path", "/assets/visualisations/appm1360/harmonic-series/harmonic-series.mp4" | first %}
 {% if vid %}
