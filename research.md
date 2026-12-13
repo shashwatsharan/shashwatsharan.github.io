@@ -5,6 +5,8 @@ title: Research
 
 My research in applied mathematics centres on nonlinear waves, dispersive partial differential equations and dynamical systems, motivated by problems in ultra-cold atomic physics, fluid dynamics and engineering. I combine asymptotic analysis with large-scale numerical computation, and I am especially drawn to problems at the intersection of mathematical theory, computation and experiment.
 
+I work on the nonlinear dynamics of waves in physical systems, and my interests mostly lie in the intersection of dispersive hydrodynamics, ultracold atomic physics and fluid dynamics. The goal of my research is to understand how nonlinearity, dispersion and confinement shape the evolution of waves in systems such as Bose–Einstein condensates and shallow water flows. I work closely with experimental collaborators to test theory directly against experiment.
+
 Below I present some results and simulations from my research. Click a topic to expand it.
 
 ## Dispersive hydrodynamics and Bose–Einstein condensates
