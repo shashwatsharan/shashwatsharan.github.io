@@ -21,6 +21,12 @@ links:
     url: https://www.linkedin.com/in/shashwatsharan/
     icon: profile
 
+# Look of the whole site. Change this one word to switch, then commit.
+#   paper  the original look (serif, small capitals, cream background)
+#   retro  plain Helvetica on grey with white panels, like Paul's Online Notes
+# Each theme other than paper lives in assets/css/themes/<name>.css
+site_theme: retro
+
 # Navigation bar (order matters)
 nav:
   - title: Home
