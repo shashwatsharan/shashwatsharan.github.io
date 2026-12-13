@@ -63,7 +63,7 @@ body {
   margin: 1.2rem 0 2rem;
 }
 @media (max-width: 600px) { .content { padding: 1rem 1rem 1.4rem; } }
-.content > p { text-align: left; hyphens: manual; }
+.content p { text-align: left; hyphens: manual; }
 
 /* headings: plain and bold, no small capitals */
 h1, h2, h3, h4 { font-weight: 700; }
