@@ -12,7 +12,7 @@
   --accent: #a8382e;              /* matte red for lecture notes and news dates */
   --measure: 50rem;               /* width of the text column */
   --sidebar: 11rem;               /* width of the left sidebar */
-  --page: 64rem;                  /* sidebar + gap + text */
+  --page: 76rem;                  /* sidebar + gap + text (was 64rem) */
   --serif: "Crimson Pro", "Iowan Old Style", Georgia, "Times New Roman", serif;
 }
 
