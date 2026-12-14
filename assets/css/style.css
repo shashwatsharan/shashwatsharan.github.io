@@ -10,7 +10,7 @@
   --faint: #f1efea;
   --link: #1f5fbf;                /* hyperlink blue for links in the page text */
   --accent: #a8382e;              /* matte red for lecture notes and news dates */
-  --measure: 50rem;               /* width of the text column */
+  --measure: 62rem;               /* width of the text column (was 50rem) */
   --sidebar: 11rem;               /* width of the left sidebar */
   --page: 76rem;                  /* sidebar + gap + text (was 64rem) */
   --serif: "Crimson Pro", "Iowan Old Style", Georgia, "Times New Roman", serif;
