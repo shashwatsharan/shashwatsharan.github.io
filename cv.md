@@ -25,7 +25,7 @@ Advisor: Prof. Rashmi Ranjan Das
 
 ## Employment
 
-2026 –
+2026 – current
 : Keith Julien Visiting Assistant Professor, University of Colorado Boulder
 
 Summer 2026
