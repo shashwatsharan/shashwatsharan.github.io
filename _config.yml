@@ -28,7 +28,7 @@ links:
 #   terminal  green-screen computer (monospace on black)
 #   win95     Windows 95 desktop (teal page, grey bevelled windows)
 # Each theme other than paper lives in assets/css/themes/<name>.css
-site_theme: win95
+site_theme: web1
 
 # Navigation bar (order matters)
 nav:
