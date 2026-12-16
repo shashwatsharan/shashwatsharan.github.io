@@ -9,12 +9,12 @@ Below I present some results and simulations from my research. Click a topic to 
 
 ## Dispersive hydrodynamics and Bose–Einstein condensates
 
-<details class="topic" markdown="1">
+<details class="topic" open markdown="1">
 <summary>Confined expansive waves in Bose–Einstein condensates</summary>
 
 A condensate released from one half of a harmonic trap expands into vacuum as a rarefaction wave, a dry dam break against the confining potential.
 
-<details class="result" markdown="1">
+<details class="result" open markdown="1">
 <summary>An exact rarefaction wave solution in a harmonic trap</summary>
 
 An elongated condensate obeys the one dimensional NLS equation with a harmonic potential
@@ -56,7 +56,7 @@ Details are in [arXiv:2607.13050](https://arxiv.org/abs/2607.13050).
 
 </details>
 
-<details class="result" markdown="1">
+<details class="result" open markdown="1">
 <summary>Experiment and simulations</summary>
 
 GPU accelerated three dimensional simulations of the confined dam break, compared directly with experiment. Published in [*Physical Review Letters*](https://journals.aps.org/prl/abstract/10.1103/38f7-ym2v).
@@ -88,12 +88,12 @@ A natural follow-up is whether confined rarefaction flows can be described exact
 
 </details>
 
-<details class="topic" markdown="1">
+<details class="topic" open markdown="1">
 <summary>Effective dissipation in turbulent superfluids</summary>
 
 In dam break reflection experiments on condensates, the reflected flow forms a shock front that looks like a classical viscous shock, even though the underlying model has no dissipation. A transverse snake instability breaks the dispersive shock wave into vortices, and on the macroscopic scale this vortex dynamics acts as an effective viscosity. The resulting shock is described by the Rankine–Hugoniot jump conditions of the compressible Euler equations. I study this with high resolution simulations of the three dimensional nonlinear Schrödinger equation and the inviscid compressible Euler equations, compared directly with experiment.
 
-<details class="result" markdown="1">
+<details class="result" open markdown="1">
 <summary>Experiment and 3D simulation of a dam-break flow</summary>
 
 <figure>
@@ -112,7 +112,7 @@ In dam break reflection experiments on condensates, the reflected flow forms a s
 
 </details>
 
-<details class="topic" markdown="1">
+<details class="topic" open markdown="1">
 <summary>A scalar formulation for irrotational Euler flows</summary>
 
 While studying the dispersionless limit of the nonlinear Schrödinger equation, I derived a scalar, complex-valued formulation that is equivalent to the compressible Euler equations for irrotational flow and, as a special case, the shallow-water equations. This formulation is, to my knowledge, new, and it brings practical advantages: fast split-step pseudospectral methods carry over almost unchanged, giving an efficient spectral scheme for irrotational Euler flows in any dimension. I am developing criteria for handling dry regions and shock formation, and extending the approach to broader classes of fluid systems.
@@ -121,7 +121,7 @@ While studying the dispersionless limit of the nonlinear Schrödinger equation, 
 
 ## Nonlinear dynamical systems
 
-<details class="topic" markdown="1">
+<details class="topic" open markdown="1">
 <summary>Oscillations and bifurcations in feedforward networks</summary>
 
 My earlier work concerned feedforward networks of unidirectionally coupled nonlinear oscillators, systems that arise in engineering settings such as antenna arrays, where controlling the collective output is essential. I mapped out, in closed form, the regions of parameter space giving qualitatively different collective behaviour: phase and amplitude synchronisation, phase locking and signal amplification. In the amplification regime I showed that unidirectional coupling fundamentally changes the classical Hopf scaling, producing a hierarchical amplitude growth across the network with its own scaling law. This work appeared as a pair of papers in the *International Journal of Bifurcation and Chaos*.
