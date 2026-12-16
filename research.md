@@ -7,10 +7,11 @@ title: Research
   /* Research page only. Delete this block to undo. */
   details.result > summary { font-size: 0.95rem; font-style: normal; font-weight: normal; letter-spacing: 0.04em; }
   .media-row { display: flex; gap: 1.5rem; align-items: center; margin: 1.2rem 0 1rem; }
-  .media-row video { flex: 0 0 60%; max-width: 60%; height: auto; border: 1px solid var(--rule); background: #fff; }
+  .media-row > .play-wrap, .media-row > video { flex: 0 0 60%; max-width: 60%; min-width: 0; }
+  .media-row video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--rule); background: #fff; }
   .media-row .media-text { flex: 1; }
   .media-row .media-text p { margin: 0 0 0.8rem; }
-  @media (max-width: 700px) { .media-row { flex-direction: column; } .media-row video { flex: none; max-width: 100%; } }
+  @media (max-width: 700px) { .media-row { flex-direction: column; } .media-row > .play-wrap, .media-row > video { flex: none; max-width: 100%; width: 100%; } }
 </style>
 
 I work on nonlinear waves, dispersive partial differential equations and dynamical systems, combining asymptotic analysis with large scale computation and close comparison with experiment. Below are some results and simulations from my research.
