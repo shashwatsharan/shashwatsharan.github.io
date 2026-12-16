@@ -3,6 +3,12 @@ layout: default
 title: Research
 ---
 
+<style>
+  /* Research page only. Delete this block to undo. */
+  figure video { max-width: 75%; }
+  details.result > summary { font-size: 0.95rem; font-style: normal; font-weight: normal; letter-spacing: 0.04em; }
+</style>
+
 I work on nonlinear waves, dispersive partial differential equations and dynamical systems, combining asymptotic analysis with large scale computation and close comparison with experiment. Below are some results and simulations from my research.
 
 ## Dispersive hydrodynamics and Bose–Einstein condensates
